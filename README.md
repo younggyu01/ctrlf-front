@@ -1,3 +1,9 @@
+> 이 저장소는 SK쉴더스 루키즈 4기 최종 팀 프로젝트 **CtrlF**의 프론트엔드 저장소([skRookies4team/ctrlf-front](https://github.com/skRookies4team/ctrlf-front))를 포크한 것입니다.
+>
+> 저는 프론트엔드를 맡아 챗봇, 교육, 퀴즈 화면과 교육 영상 제작·검토 화면을 만들고, Keycloak 역할에 따른 화면 접근과 Spring, FastAPI 서버 연동을 구현했습니다.
+>
+> 실제 화면과 시연 영상: https://younggyu01.github.io/#ctrlf
+
 # ctrlf-front
 
 CTRL+F 프로젝트의 React + TypeScript + Vite 기반 프론트엔드 애플리케이션입니다.

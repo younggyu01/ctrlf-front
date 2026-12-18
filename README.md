@@ -2,6 +2,8 @@
 >
 > 저는 프론트엔드를 맡아 챗봇, 교육, 퀴즈 화면과 교육 영상 제작·검토 화면을 만들고, Keycloak 역할에 따른 화면 접근과 Spring, FastAPI 서버 연동을 구현했습니다.
 >
+> 백엔드 저장소에는 Keycloak realm 초기 설정(사용자 속성, 역할, 시드 사용자)과 로그인 테마, Keycloak 사용자 조회 수정을 반영했습니다.
+>
 > 실제 화면과 시연 영상: https://younggyu01.github.io/#ctrlf
 
 # ctrlf-front
